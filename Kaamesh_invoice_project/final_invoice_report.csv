@@ -1,0 +1,6 @@
+File_Name,Date,Amount,Status,is_outlier,anomaly_score,is_anomaly,anomaly_reason
+inv-1.jpeg,Unknown,0.0,Review Required (Zero Amount),False,1,True,OCR Extraction Error
+inv-3.jpeg,03/12/2006,2100.0,Valid,False,1,False,Normal
+inv-2.png,06/10/2021,0.0,Review Required (Zero Amount),False,1,True,OCR Extraction Error
+inv-4.png,Unknown,0.0,Review Required (Zero Amount),False,1,True,OCR Extraction Error
+inv-5.png,27 December 2011,3451.0,Valid,False,-1,True,Normal
